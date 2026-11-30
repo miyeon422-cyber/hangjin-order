@@ -823,7 +823,7 @@ const CATEGORIES = [
       {id:"samwonhotreg", name:"삼원가든 매운맛 50g", price:3500, unit:"팩", step:1, weightKg:0.05, note:"2개 주문 시 1개 추가 증정"},
       {id:"hanwoojatturi", name:"한우자투리", price:55000, unit:"kg", step:0.5},
       {id:"beefbarnuts", name:"한입비프바 넛츠", price:40000, unit:"kg", step:0.5},
-      {id:"beefbarcheese", name:"한입비프바 치즈", price:40000, unit:"kg", step:0.5},
+      {id:"beefbarcheese", name:"한입비프바 치즈", price:40000, unit:"kg", step:0.5, max:2},
       {id:"jikhwapung", name:"직화풍", price:26000, unit:"kg", step:0.5},
       {id:"jikhwachili", name:"직화칠리", price:26000, unit:"kg", step:0.5},
       {id:"handonbbq", name:"한돈바베큐", price:26000, unit:"kg", step:0.5, max:4},
@@ -834,8 +834,8 @@ const CATEGORIES = [
     id: "sale",
     label: "할인상품",
     items: [
-      {id:"gangsoegogi", name:"[할인] 강강 갈비맛쇠고기육포 50g", price:1000, unit:"봉", step:1, max:6355, hideStock:true, weightKg:0.05},
-      {id:"handonbbq100", name:"[할인] 한돈바베큐 100g", price:3000, unit:"팩", step:1, max:960, hideStock:true, weightKg:0.1},
+      {id:"gangsoegogi", name:"[할인] 강강 갈비맛쇠고기육포 50g", price:1000, unit:"봉", step:1, max:6355, weightKg:0.05},
+      {id:"handonbbq100", name:"[할인] 한돈바베큐 100g", price:3000, unit:"팩", step:1, max:960, weightKg:0.1},
     ]
   },
   {
